@@ -62,23 +62,23 @@ garantizar una transición fluida.
 
 # 4. Viabilidad Legal y Regulatoria:
 ## Cumplimiento Normativo:
-● Regulaciones de protección de datos: Estas leyes aseguran que los datos
-personales, como las huellas dactilares, se manejen de manera segura y no
-se utilicen de manera inapropiada.
-● Privacidad escolar: Estas regulaciones protegen la información de los
-estudiantes, garantizando que solo se comparta de manera adecuada y con
-el consentimiento necesario.
-● Consentimiento informado: Antes de recopilar las huellas dactilares de los
-alumnos, se necesita el permiso claro de los padres o tutores para hacerlo.
-● Seguridad de datos: Se deben tomar medidas para proteger la información
-recopilada, como asegurar que esté cifrada y que solo las personas
-autorizadas puedan acceder a ella.
-● Normativas biométricas: Estas leyes se centran en cómo se pueden utilizar y
-proteger los datos biométricos, como las huellas dactilares, para garantizar la
-privacidad y la seguridad de las personas.
-● Ley ARCO: En México protege los datos personales en manos de
-particulares. Establece el derecho de los individuos a acceder, rectificar,
-cancelar u oponerse al tratamiento de sus datos personales. Obliga a obtener
-consentimiento para usar dichos datos y a implementar medidas de
-seguridad para protegerlos. Su objetivo es garantizar la privacidad y el control
-sobre la información personal de las personas
+* * ● Regulaciones de protección de datos: Estas leyes aseguran que los datos
+* * personales, como las huellas dactilares, se manejen de manera segura y no
+* * se utilicen de manera inapropiada.
+* * ● Privacidad escolar: Estas regulaciones protegen la información de los
+* * estudiantes, garantizando que solo se comparta de manera adecuada y con
+* * el consentimiento necesario.
+* * ● Consentimiento informado: Antes de recopilar las huellas dactilares de los
+* * alumnos, se necesita el permiso claro de los padres o tutores para hacerlo.
+* * ● Seguridad de datos: Se deben tomar medidas para proteger la información
+* * recopilada, como asegurar que esté cifrada y que solo las personas
+* * autorizadas puedan acceder a ella.
+* * ● Normativas biométricas: Estas leyes se centran en cómo se pueden utilizar y
+* * proteger los datos biométricos, como las huellas dactilares, para garantizar la
+* * privacidad y la seguridad de las personas.
+* * ● Ley ARCO: En México protege los datos personales en manos de
+* * particulares. Establece el derecho de los individuos a acceder, rectificar,
+* * cancelar u oponerse al tratamiento de sus datos personales. Obliga a obtener
+* * consentimiento para usar dichos datos y a implementar medidas de
+* * seguridad para protegerlos. Su objetivo es garantizar la privacidad y el control
+* * sobre la información personal de las personas
